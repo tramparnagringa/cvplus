@@ -83,8 +83,10 @@ A instalação é uma cópia na sua conta e não atualiza sozinha. Quando sair u
 
 ## Estrutura do repositório
 
-- `skills/cv-plus/SKILL.md` — a skill, fonte única das instruções para todas as ferramentas.
+- `skills/cv-plus/SKILL.md` — a skill, fonte única das instruções para todas as ferramentas, incluindo a especificação do template CV+.
+- `skills/cv-plus/assets/template-cv-plus.docx` — o template editável do currículo, preto e branco, uma coluna, hierarquia por tamanho e negrito.
 - `.codex-plugin/plugin.json` — o manifesto do plugin do ChatGPT.
+- `.agents/plugins/marketplace.json` e `.claude-plugin/` — manifestos para importar o repositório direto pela URL.
 - `assets/icon.png` — o ícone do plugin.
 
 Para gerar os arquivos de uma nova release, a partir da raiz do repositório:
