@@ -1,0 +1,26 @@
+{
+  "author": {
+    "name": "Trampar na Gringa"
+  },
+  "description": "Especialista em otimização de currículos pelo método CV+, do Trampar na Gringa.",
+  "interface": {
+    "capabilities": [
+      "skills"
+    ],
+    "category": "Productivity",
+    "composerIcon": "./assets/icon.png",
+    "defaultPrompt": [
+      "Analise meu currículo.",
+      "Reescreva meu currículo pelo método CV+.",
+      "Otimize meu currículo para esta vaga."
+    ],
+    "developerName": "Trampar na Gringa",
+    "displayName": "CV+ Optimization Specialist",
+    "logo": "./assets/icon.png",
+    "longDescription": "Especialista em currículos baseados em habilidades. Analisa, reorganiza e reescreve seu currículo pelo método CV+ do Trampar na Gringa, destacando as habilidades e experiências mais relevantes para a vaga que você quer.",
+    "shortDescription": "Otimize seu currículo pelo método CV+."
+  },
+  "name": "cv-plus",
+  "skills": "./skills/",
+  "version": "1.0.0"
+}
