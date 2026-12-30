@@ -2,6 +2,20 @@
 
 Assistente de otimização de currículos pelo método **CV+**, do [Trampar na Gringa](https://cvplus.tramparnagringa.com.br). Ele analisa, reorganiza e reescreve seu currículo destacando as habilidades e experiências mais relevantes para a vaga que você quer.
 
+## Jeito mais rápido: peça para a sua IA
+
+Abra uma conversa nova na IA que você usa e cole isto:
+
+> Instala a skill CV+ disponível em https://github.com/tramparnagringa/cvplus e depois me ajuda a otimizar meu currículo pelo método CV+.
+
+Em agentes que executam comandos ou importam plugins do GitHub, como Claude Code, Codex, OpenCode e Cursor, ela instala de verdade e a skill fica salva para as próximas conversas. Em chats comuns, como ChatGPT, Claude e Gemini no navegador, ela lê as instruções do repositório e já trabalha com o método naquela conversa, mas não fica instalada para depois. Para deixar instalado nesses chats, siga o passo a passo da sua ferramenta abaixo, leva menos de 2 minutos.
+
+Quem usa agente de código também pode instalar direto no terminal, para todos os agentes detectados na máquina:
+
+```bash
+npx skills add tramparnagringa/cvplus -g
+```
+
 É uma única skill, em [`skills/cv-plus/SKILL.md`](skills/cv-plus/SKILL.md), empacotada para cada ferramenta. Escolha a sua:
 
 | Ferramenta | Arquivo | Como instala |
